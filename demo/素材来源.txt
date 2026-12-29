@@ -1,0 +1,22 @@
+素材来源与使用说明
+
+地图轮廓：DataV 行政区 GeoJSON
+https://geo.datav.aliyun.com/areas_v3/bound/150000_full.json
+
+草原照片：Sergio Tittarini（CC BY 2.0）
+https://commons.wikimedia.org/wiki/File:Hulunbuir_Grasslands,_Inner_Mongolia_-_9758734754.jpg
+
+马群照片：
+https://commons.wikimedia.org/wiki/File:Horses_in_Zhalatu.jpg
+
+赛马照片：Mark Fischer，蒙古国那达慕文化照片
+https://commons.wikimedia.org/wiki/File:Nadaam_Racers.jpg
+
+搏克照片：Michael Mooney（CC BY 2.0）
+https://commons.wikimedia.org/wiki/File:Mongolian_Wrestling_in_Inner_Mongolia_2.jpg
+
+射箭照片：蒙古国那达慕文化照片
+https://commons.wikimedia.org/wiki/File:Archers_at_a_Mongolian_Naadam.jpg
+
+三艺人物：根据用户提供的参考图重新绘制。
+照片用于传统文化介绍，不代表各盟市活动现场实拍。
