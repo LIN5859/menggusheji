@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>原型设计｜内蒙古那达慕</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/prototypes.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="container nav-inner">
+            <a class="brand" href="index.html">那达慕 · 网页设计</a>
+            <nav aria-label="页面导航">
+                <a href="index.html#overview">作品介绍</a>
+                <a href="index.html#preview">效果展示</a>
+                <a href="index.html#interaction">交互演示</a>
+                <a href="index.html#design">设计思路</a>
+                <a href="prototypes.html" class="current-page" aria-current="page">原型设计</a>
+                <a href="index.html#code">代码展示</a>
+                <a href="index.html#summary">制作总结</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="prototype-intro">
+            <div class="container">
+                <h1>网页原型设计</h1>
+                <p>从页面结构到最终视觉表现，将五种交互界面的低保真线框图与高保真效果图进行对照，展示布局、内容层级和视觉风格。</p>
+                <div class="prototype-types">
+                    <article>
+                        <h2>低保真原型</h2>
+                        <p>使用灰度线框、图片占位和文字块表达页面结构，重点呈现地图、导航、详情区与内容之间的关系。</p>
+                    </article>
+                    <article>
+                        <h2>高保真效果</h2>
+                        <p>加入实际图片、字体、色彩和完整内容，使用网页运行截图展示最终效果。</p>
+                    </article>
+                </div>
+                <p class="prototype-note">低保真图为 AI 根据当前网页结构补绘的原型示意，高保真图为现有网页截图，并非原始开发阶段的历史记录。</p>
+            </div>
+        </section>
+
+        <section class="container prototype-section" aria-label="各界面原型对照">
+            <nav class="prototype-index" aria-label="原型目录">
+                <a href="#home">互动地图</a>
+                <a href="#city">盟市详情</a>
+                <a href="#horse">赛马</a>
+                <a href="#wrestling">搏克</a>
+                <a href="#archery">射箭</a>
+            </nav>
+            <article class="prototype-card" id="home">
+                <header>
+                    <h2>互动地图首页</h2>
+                    <p>以地图为视觉中心，右侧排列十二盟市入口，三艺人物作为文化项目的快捷入口。</p>
+                </header>
+                <div class="prototype-pair">
+                    <figure>
+                        <figcaption>低保真线框图</figcaption>
+                        <a href="images/prototypes/home-low.png" target="_blank" rel="noopener">
+                            <img src="images/prototypes/home-low.png" alt="互动地图首页低保真线框图" loading="lazy">
+                        </a>
+                    </figure>
+                    <figure>
+                        <figcaption>高保真效果图</figcaption>
+                        <a href="images/prototypes/home-high.png" target="_blank" rel="noopener">
+                            <img src="images/prototypes/home-high.png" alt="互动地图首页高保真效果图" loading="lazy">
+                        </a>
+                    </figure>
+                </div>
+            </article>
+            <article class="prototype-card" id="city">
+                <header>
+                    <h2>盟市详情</h2>
+                    <p>采用右侧抽屉布局，依次安排头图、盟市名称、文化介绍、特色项目与切换入口。十二盟市共用该布局，此处以呼和浩特为例。</p>
+                </header>
+                <div class="prototype-pair">
+                    <figure>
+                        <figcaption>低保真线框图</figcaption>
+                        <a href="images/prototypes/city-low.png" target="_blank" rel="noopener">
+                            <img src="images/prototypes/city-low.png" alt="盟市详情低保真线框图" loading="lazy">
+                        </a>
+                    </figure>
+                    <figure>
+                        <figcaption>高保真效果图</figcaption>
+                        <a href="images/prototypes/city-high.png" target="_blank" rel="noopener">
+                            <img src="images/prototypes/city-high.png" alt="盟市详情高保真效果图" loading="lazy">
+                        </a>
+                    </figure>
+                </div>
+            </article>
+            <article class="prototype-card" id="horse">
+                <header>
+                    <h2>赛马详情</h2>
+                    <p>在保留地图背景的同时展示赛马文化照片、主题介绍和项目分类。</p>
+                </header>
+                <div class="prototype-pair">
+                    <figure>
+                        <figcaption>低保真线框图</figcaption>
+                        <a href="images/prototypes/horse-low.png" target="_blank" rel="noopener">
+                            <img src="images/prototypes/horse-low.png" alt="赛马详情低保真线框图" loading="lazy">
+                        </a>
+                    </figure>
+                    <figure>
+                        <figcaption>高保真效果图</figcaption>
+                        <a href="images/prototypes/horse-high.png" target="_blank" rel="noopener">
+                            <img src="images/prototypes/horse-high.png" alt="赛马详情高保真效果图" loading="lazy">
+                        </a>
+                    </figure>
+                </div>
+            </article>
+            <article class="prototype-card" id="wrestling">
+                <header>
+                    <h2>搏克详情</h2>
+                    <p>通过统一的详情版式展示搏克文化、传统服饰及项目介绍。</p>
+                </header>
+                <div class="prototype-pair">
+                    <figure>
+                        <figcaption>低保真线框图</figcaption>
+                        <a href="images/prototypes/wrestling-low.png" target="_blank" rel="noopener">
+                            <img src="images/prototypes/wrestling-low.png" alt="搏克详情低保真线框图" loading="lazy">
+                        </a>
+                    </figure>
+                    <figure>
+                        <figcaption>高保真效果图</figcaption>
+                        <a href="images/prototypes/wrestling-high.png" target="_blank" rel="noopener">
+                            <img src="images/prototypes/wrestling-high.png" alt="搏克详情高保真效果图" loading="lazy">
+                        </a>
+                    </figure>
+                </div>
+            </article>
+            <article class="prototype-card" id="archery">
+                <header>
+                    <h2>射箭详情</h2>
+                    <p>延续三艺详情的统一布局，以图文形式介绍传统射箭文化。</p>
+                </header>
+                <div class="prototype-pair">
+                    <figure>
+                        <figcaption>低保真线框图</figcaption>
+                        <a href="images/prototypes/archery-low.png" target="_blank" rel="noopener">
+                            <img src="images/prototypes/archery-low.png" alt="射箭详情低保真线框图" loading="lazy">
+                        </a>
+                    </figure>
+                    <figure>
+                        <figcaption>高保真效果图</figcaption>
+                        <a href="images/prototypes/archery-high.png" target="_blank" rel="noopener">
+                            <img src="images/prototypes/archery-high.png" alt="射箭详情高保真效果图" loading="lazy">
+                        </a>
+                    </figure>
+                </div>
+            </article>
+            <div class="prototype-end">
+                <a class="primary-button" href="index.html#design">返回设计说明</a>
+                <a class="secondary-button" href="demo/index.html" target="_blank" rel="noopener">体验完整网站 ↗</a>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

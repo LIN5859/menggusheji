@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>内蒙古那达慕｜网站设计与制作说明</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="container nav-inner">
+            <a class="brand" href="#top">那达慕 · 网页设计</a>
+            <nav aria-label="页面导航">
+                <a href="#overview">作品介绍</a>
+                <a href="#preview">效果展示</a>
+                <a href="#interaction">交互演示</a>
+                <a href="#design">设计思路</a>
+                <a href="prototypes.html">原型设计</a>
+                <a href="#code">代码展示</a>
+                <a href="#summary">制作总结</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="top">
+        <section class="hero" id="overview">
+            <div class="container">
+                <div class="hero-layout">
+                    <div class="hero-copy">
+                        <p class="eyebrow">网页设计与制作 · 主题作品</p>
+                        <h1>内蒙古那达慕<br><span>寻迹十二盟市</span></h1>
+                        <p class="hero-description">以一张可交互的内蒙古地图为线索，将十二盟市的节庆特色与赛马、搏克、射箭传统体育项目结合，做成一张可以点击探索的草原文化图鉴。</p>
+                        <div class="hero-actions">
+                            <a class="primary-button" href="#preview">查看作品效果</a>
+                            <a class="secondary-button" href="demo/index.html" target="_blank" rel="noopener">打开完整网站 ↗</a>
+                        </div>
+                    </div>
+                    <div class="hero-art">
+                        <img src="demo/images/three-arts.png" alt="赛马、搏克、射箭三组蒙古族传统体育人物插画">
+                        <div class="hero-ground"></div>
+                    </div>
+                </div>
+                <div class="project-meta">
+                    <div><strong>12</strong><span>盟市文化介绍</span></div>
+                    <div><strong>3</strong><span>男儿三艺项目</span></div>
+                    <div><strong>1</strong><span>交互式主页面</span></div>
+                    <div><strong>HTML / CSS / JS</strong><span>原生前端技术</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container" id="preview">
+            <div class="section-heading">
+                <h2>作品效果展示</h2>
+                <p>切换不同状态，直接查看原网页的实际交互效果。</p>
+            </div>
+            <div class="preview-panel">
+                <div class="preview-toolbar">
+                    <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+                    <div class="preview-tabs" aria-label="预览状态">
+                        <button class="preview-tab active" type="button" data-preview="home">互动地图</button>
+                        <button class="preview-tab" type="button" data-preview="city">盟市侧栏</button>
+                        <button class="preview-tab" type="button" data-preview="horse">赛马</button>
+                        <button class="preview-tab" type="button" data-preview="wrestling">搏克</button>
+                        <button class="preview-tab" type="button" data-preview="archery">射箭</button>
+                    </div>
+                    <a href="demo/index.html" target="_blank" rel="noopener" class="open-demo">全屏打开 ↗</a>
+                </div>
+                <iframe class="preview-frame" id="preview-frame" src="demo/index.html" title="那达慕互动地图实际网页预览"></iframe>
+                <p class="preview-caption" id="preview-caption">首页为十二盟市地图，点击地图或右侧索引可阅读对应城市的详情。</p>
+            </div>
+            <div class="feature-list">
+                <article><h3>地图联动</h3><p>地图划分为十二个可操作区域，鼠标悬停时区域高亮，并显示盟市名称。</p></article>
+                <article><h3>侧栏阅读</h3><p>点击盟市后在右侧显示照片、特色介绍和主打项目，不离开原页面。</p></article>
+                <article><h3>人物入口</h3><p>三个传统竞技人物分别对应赛马、搏克、射箭，点击后查看项目知识。</p></article>
+                <article><h3>关闭与返回</h3><p>点击关闭按钮、遮罩或按 Esc 可返回地图，盟市之间也能直接切换。</p></article>
+            </div>
+        </section>
+
+        <section class="section container" id="interaction">
+            <div class="section-heading">
+                <h2>交互演示视频</h2>
+                <p>通过录屏展示网站的地图联动、盟市详情与三艺页面的实际操作过程。</p>
+            </div>
+            <div class="interaction-video-panel">
+                <video id="interaction-video" controls playsinline preload="metadata" aria-label="那达慕网站交互演示录屏">
+                    <source src="videos/0cbf50e3d26673d1aee286b91c039ffb.mp4" type="video/mp4">
+                    当前浏览器不支持视频播放。
+                </video>
+                <p class="interaction-video-status" id="interaction-video-status" hidden>演示视频尚未放入本地文件夹，请将录制的 MP4 文件放进 videos 文件夹。</p>
+            </div>
+        </section>
+        <section class="section design-section" id="design">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>设计思路</h2>
+                    <p>围绕那达慕文化主题，将信息展示、页面视觉和交互结合起来。</p>
+                </div>
+                <div class="design-grid">
+                    <article class="design-card">
+                        <h3>主题与布局</h3>
+                        <p>把地图作为页面主体，右侧设置盟市索引，三艺人物穿插在地图周围。页面没有额外的多级导航，主要内容集中在一个页面内，方便用户快速了解各地特色。</p>
+                        <div class="layout-diagram" aria-label="首页结构示意">
+                            <div class="layout-title">主题标题</div>
+                            <div class="layout-columns"><div class="layout-map">互动地图<br>三艺人物</div><div class="layout-index">盟市索引</div></div>
+                        </div>
+                    </article>
+                    <article class="design-card">
+                        <h3>色彩与字体</h3>
+                        <p>以米黄色为背景，搭配低饱和草原绿色、棕色和深色文字。标题采用具有传统文化气质的宋体类字体，正文采用易阅读的无衬线字体。</p>
+                        <div class="palette">
+                            <div><i style="background:#f5efdc"></i><span>纸张色</span><code>#F5EFDC</code></div>
+                            <div><i style="background:#687a5c"></i><span>草原绿</span><code>#687A5C</code></div>
+                            <div><i style="background:#9b704e"></i><span>暖棕色</span><code>#9B704E</code></div>
+                            <div><i style="background:#46493b"></i><span>墨绿色</span><code>#46493B</code></div>
+                        </div>
+                    </article>
+                    <article class="design-card asset-card">
+                        <h3>图片与人物</h3>
+                        <p>人物插画参考蒙古族服饰和传统体育主题进行重新绘制，用作三个独立的交互入口；侧栏配合草原与竞技照片展示，使页面内容更加直观。</p>
+                        <img src="demo/images/three-arts.png" alt="网站中使用的三个传统竞技人物">
+                    </article>
+                </div>
+                <div class="flow-card">
+                    <h3>交互流程</h3>
+                    <div class="flow">
+                        <div>进入地图</div><span>→</span><div>选择盟市或人物</div><span>→</span><div>右侧展示详情</div><span>→</span><div>关闭返回地图</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container" id="code">
+            <div class="section-heading">
+                <h2>核心代码展示</h2>
+                <p>以下为原网站的核心代码片段，完整源文件可在每个代码框下方下载。</p>
+            </div>
+            <div class="file-layout">
+                <h3>项目文件结构</h3>
+                <pre>demo/
+├── index.html           主页面
+├── css/
+│   └── style.css        布局、地图与侧栏样式
+├── js/
+│   ├── data.js          十二盟市与三艺数据
+│   └── main.js          交互逻辑
+└── images/              本地照片与人物素材</pre>
+            </div>
+            <div class="code-grid">
+                <article class="code-card">
+        <div class="code-head">
+            <div><span class="file-type">HTML · index.html</span><h3>入口结构</h3></div>
+            <button class="copy-button" type="button">复制代码</button>
+        </div>
+        <p>使用带有 data-art 属性的按钮，让三个传统人物分别对应三个项目。</p>
+        <pre><code>&lt;button aria-label=&quot;赛马&quot; class=&quot;figure figure-horse&quot; data-art=&quot;horse&quot; type=&quot;button&quot;&gt;
+       &lt;span class=&quot;figure-picture&quot;&gt;
+       &lt;/span&gt;
+       &lt;span class=&quot;figure-caption&quot;&gt;
+        赛马
+       &lt;/span&gt;
+      &lt;/button&gt;
+      &lt;button aria-label=&quot;搏克&quot; class=&quot;figure figure-wrestling&quot; data-art=&quot;wrestling&quot; type=&quot;button&quot;&gt;
+       &lt;span class=&quot;figure-picture&quot;&gt;
+       &lt;/span&gt;
+       &lt;span class=&quot;figure-caption&quot;&gt;
+        搏克
+       &lt;/span&gt;
+      &lt;/button&gt;
+      &lt;button aria-label=&quot;射箭&quot; class=&quot;figure figure-archery&quot; data-art=&quot;archery&quot; type=&quot;button&quot;&gt;
+       &lt;span class=&quot;figure-picture&quot;&gt;
+       &lt;/span&gt;
+       &lt;span class=&quot;figure-caption&quot;&gt;
+        射箭
+       &lt;/span&gt;
+      &lt;/button&gt;</code></pre>
+        <a class="source-link" href="demo/index.html" download="index.html">下载完整 index.html →</a>
+    </article>
+<article class="code-card">
+        <div class="code-head">
+            <div><span class="file-type">CSS · style.css</span><h3>交互样式</h3></div>
+            <button class="copy-button" type="button">复制代码</button>
+        </div>
+        <p>利用区域状态与过渡动画，实现地图高亮、侧栏从屏幕右侧滑入。</p>
+        <pre><code>.region {
+    cursor: pointer;
+    stroke: #898671;
+    stroke-width: 1;
+    stroke-linejoin: round;
+    transition: fill .16s, stroke .16s, filter .16s;
+}
+
+.region:hover, .region:focus, .region.active {
+    fill: #c1a479;
+    stroke: #a16b3d;
+    stroke-width: 2.3;
+    filter: drop-shadow(0 0 3px #ba9258);
+}
+
+.drawer {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 21;
+    width: min(640px, 94vw);
+    background: #f3edd9;
+    border-left: 1px solid #c9c0a0;
+    box-shadow: -8px 0 32px #262b2033;
+    transform: translateX(105%);
+    transition: transform .28s ease;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-color: #b8ad91 #f3edd9;
+}
+
+.drawer.open {
+    transform: translateX(0);
+}</code></pre>
+        <a class="source-link" href="demo/css/style.css" download="style.css">下载完整 style.css →</a>
+    </article>
+<article class="code-card">
+        <div class="code-head">
+            <div><span class="file-type">JavaScript · main.js</span><h3>事件与侧栏</h3></div>
+            <button class="copy-button" type="button">复制代码</button>
+        </div>
+        <p>通过状态 class 控制地图联动、遮罩和侧栏的打开关闭，并管理焦点位置。</p>
+        <pre><code>    function highlight(id) {
+        cityElements.forEach(function (element) {
+            element.classList.toggle(&quot;active&quot;, element.dataset.city === id);
+        });
+    }
+
+    function hideTooltip() {
+        tooltip.style.display = &quot;none&quot;;
+    }
+
+    function showDrawer() {
+        clearTimeout(closeTimer);
+        if (!drawer.classList.contains(&quot;open&quot;)) {
+            focusBeforeDrawer = document.activeElement;
+        }
+        overlay.hidden = false;
+        drawer.removeAttribute(&quot;inert&quot;);
+        drawer.setAttribute(&quot;aria-hidden&quot;, &quot;false&quot;);
+        document.body.classList.add(&quot;drawer-open&quot;);
+        requestAnimationFrame(function () {
+            overlay.classList.add(&quot;visible&quot;);
+            drawer.classList.add(&quot;open&quot;);
+        });
+        drawer.scrollTop = 0;
+        closeButton.focus({ preventScroll: true });
+    }
+
+    function closeDrawer() {
+        drawer.classList.remove(&quot;open&quot;);
+        overlay.classList.remove(&quot;visible&quot;);
+        drawer.setAttribute(&quot;aria-hidden&quot;, &quot;true&quot;);
+        drawer.setAttribute(&quot;inert&quot;, &quot;&quot;);
+        document.body.classList.remove(&quot;drawer-open&quot;);
+        currentCity = null;
+        highlight(null);
+        hideTooltip();
+        closeTimer = setTimeout(function () {
+            overlay.hidden = true;
+        }, 290);
+        if (focusBeforeDrawer &amp;&amp; typeof focusBeforeDrawer.focus === &quot;function&quot;) {
+            focusBeforeDrawer.focus({ preventScroll: true });
+        }
+    }</code></pre>
+        <a class="source-link" href="demo/js/main.js" download="main.js">下载完整 main.js →</a>
+    </article>
+<article class="code-card">
+        <div class="code-head">
+            <div><span class="file-type">JavaScript · data.js</span><h3>内容数据</h3></div>
+            <button class="copy-button" type="button">复制代码</button>
+        </div>
+        <p>将盟市介绍、图片及主打项目放入数据对象，便于维护内容而不用重复编写页面。</p>
+        <pre><code>const cityData = [
+    {
+        id: &quot;hohhot&quot;, name: &quot;呼和浩特市&quot;, tag: &quot;首府综合性那达慕&quot;, image: &quot;wrestle.jpg&quot;,
+        paragraphs: [
+            &quot;呼和浩特是内蒙古自治区首府，城市街巷与周边草原相互连接。这里的那达慕把传统竞技、民族服饰、民间游戏和草原生活汇集在一起，呈现出综合性节庆的风貌。&quot;,
+            &quot;搏克和射箭是其中富有观赏性的传统项目，布鲁体现投掷的技巧与准度，喜塔尔和沙嘎则让人认识蒙古族棋类与骨骰游戏中的智慧。除了观看比赛，游客也可以通过体验传统游艺，了解草原居民的日常生活与文化习惯。&quot;,
+            &quot;从城市走向草原，那达慕不仅是一场比赛，也是不同年龄的人共同参与的文化聚会。&quot;
+        ],
+        projects: [&quot;搏克&quot;, &quot;射箭&quot;, &quot;布鲁&quot;, &quot;喜塔尔&quot;, &quot;沙嘎&quot;]
+    },    // 其余盟市数据按相同结构组织
+];</code></pre>
+        <a class="source-link" href="demo/js/data.js" download="data.js">下载完整 data.js →</a>
+    </article>
+            </div>
+        </section>
+
+        <section class="section summary-section" id="summary">
+            <div class="container summary-inner">
+                <div>
+                    <p class="eyebrow">设计制作总结</p>
+                    <h2>让传统文化变得<br>更容易了解</h2>
+                </div>
+                <div class="summary-copy">
+                    <p>本次设计围绕内蒙古那达慕文化开展，将原来较为分散的内容整理成地图与侧栏相结合的单页网站。制作过程中重点练习了 HTML 页面结构、CSS 布局和 JavaScript 事件处理，并学习了通过数据对象统一管理多个盟市内容的方法。</p>
+                    <p>后续还可以继续补充不同盟市的实地照片和更丰富的文化资料，进一步改善移动设备上的阅读体验。</p>
+                    <a class="primary-button" href="demo/index.html" target="_blank" rel="noopener">体验原网站 ↗</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer"><div class="container">内蒙古那达慕 · 网站设计与制作说明</div></footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
